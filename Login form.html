@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #bcf0f5;
+        }
+        .container {
+            width: 350px;
+            margin: auto;
+            background: rgb(101, 98, 98);
+            padding: 40px;
+            margin-top: 80px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px 0px #aaa;
+        }
+        h2 {
+            text-align: center; 
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 50px;
+            border: 2px solid #59025e;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #48048b;
+            color: rgb(7, 243, 223);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+        }
+        button:hover {
+            background-color: #0b7dda;
+        }
+        .links {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .links a {
+            text-decoration: none;
+            color: #2196F3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Login</h2>
+    <form action="#" method="post">
+        
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+
+        <div class="links">
+            <p>Don't have an account? <a href="Register here.html">Register here</a></p>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
